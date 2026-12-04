@@ -41,11 +41,11 @@ interests:
   <tr>
     <td width="50%" valign="top">
 
-### 🎮 Mission 01 — Project Alpha  
-**Type:** Web / App / Tool  
-**About:** A short one-line description of what this project does.  
+### 🎮 Mission 01 — Mahavir Realtors  
+**Type:** Website /Tool  
+**About:** A website for finding properties in india to buy,sell and rent. 
 **Tech:** `HTML` `CSS` `JavaScript`  
-**Link:** [Open Project](https://github.com/carlinidk/REPO-NAME-1)
+**Link:** [Open Project](https://lightsalmon-dotterel-886583.hostingersite.com/)
 
 </td>
     <td width="50%" valign="top">
