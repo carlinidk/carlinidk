@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+width="800" height="460" viewBox="0 0 800 460">
+<rect width="800" height="460" rx="12" fill="#10101e"/>
+<rect x="8" y="8" width="784" height="444"
+rx="8" fill="none" stroke="#684196" stroke-width="2"/>
+<g font-family="monospace">
+<text x="32" y="48" font-size="23"
+font-weight="bold" fill="#d8b4fe">PLAYER STATS</text>
+<circle cx="695" cy="40" r="5" fill="#67e8f9">
+<animate attributeName="opacity" values="1;0.2;1"
+dur="2s" repeatCount="indefinite"/>
+</circle>
+<text x="708" y="45" font-size="13"
+fill="#67e8f9">ONLINE</text>
+
+    <rect x="32" y="70" width="360" height="80"
+    rx="5" fill="#1b172b" stroke="#493460"/>
+    <text x="50" y="106" font-size="28"
+    font-weight="bold" fill="#c084fc">22</text>
+    <text x="50" y="131" font-size="12"
+    fill="#a9a0bd">PUBLIC REPOS</text>
+    
+    <rect x="408" y="70" width="360" height="80"
+    rx="5" fill="#1b172b" stroke="#493460"/>
+    <text x="426" y="106" font-size="28"
+    font-weight="bold" fill="#facc15">0</text>
+    <text x="426" y="131" font-size="12"
+    fill="#a9a0bd">STARS EARNED</text>
+    
+    <rect x="32" y="162" width="360" height="80"
+    rx="5" fill="#1b172b" stroke="#493460"/>
+    <text x="50" y="198" font-size="28"
+    font-weight="bold" fill="#67e8f9">3</text>
+    <text x="50" y="223" font-size="12"
+    fill="#a9a0bd">FOLLOWERS</text>
+    
+    <rect x="408" y="162" width="360" height="80"
+    rx="5" fill="#1b172b" stroke="#493460"/>
+    <text x="426" y="198" font-size="28"
+    font-weight="bold" fill="#86efac">0</text>
+    <text x="426" y="223" font-size="12"
+    fill="#a9a0bd">REPO FORKS</text>
+    
+<text x="32" y="280" font-size="16"
+fill="#c084fc">PRIMARY LANGUAGES</text>
+
+    <text x="32" y="315" font-size="13"
+    fill="#e2e8f0">JavaScript</text>
+    <rect x="205" y="305" width="490" height="12"
+    rx="2" fill="#30253f"/>
+    <rect x="205" y="305" width="147.0"
+    height="12" rx="2" fill="#c084fc"/>
+    <text x="713" y="315" font-size="12"
+    fill="#c084fc">30%</text>
+    
+    <text x="32" y="344" font-size="13"
+    fill="#e2e8f0">HTML</text>
+    <rect x="205" y="334" width="490" height="12"
+    rx="2" fill="#30253f"/>
+    <rect x="205" y="334" width="147.0"
+    height="12" rx="2" fill="#67e8f9"/>
+    <text x="713" y="344" font-size="12"
+    fill="#67e8f9">30%</text>
+    
+    <text x="32" y="373" font-size="13"
+    fill="#e2e8f0">Python</text>
+    <rect x="205" y="363" width="490" height="12"
+    rx="2" fill="#30253f"/>
+    <rect x="205" y="363" width="147.0"
+    height="12" rx="2" fill="#facc15"/>
+    <text x="713" y="373" font-size="12"
+    fill="#facc15">30%</text>
+    
+    <text x="32" y="402" font-size="13"
+    fill="#e2e8f0">TypeScript</text>
+    <rect x="205" y="392" width="490" height="12"
+    rx="2" fill="#30253f"/>
+    <rect x="205" y="392" width="49.0"
+    height="12" rx="2" fill="#86efac"/>
+    <text x="713" y="402" font-size="12"
+    fill="#86efac">10%</text>
+    
+<text x="400" y="435" text-anchor="middle"
+font-size="10" fill="#67e8f9">
+GITHUB DATA SYNC / 2026-12-04 UTC
+</text>
+</g></svg>
