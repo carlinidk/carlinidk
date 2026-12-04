@@ -32,6 +32,58 @@ interests:
 <p align="center">
   <code>NEW SKILLS LOADING...</code>
 </p>
+
+---
+
+## 🏆 LEVEL 03 — FEATURED BUILDS
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+
+### 🎮 Mission 01 — Project Alpha  
+**Type:** Web / App / Tool  
+**About:** A short one-line description of what this project does.  
+**Tech:** `HTML` `CSS` `JavaScript`  
+**Link:** [Open Project](https://github.com/carlinidk/REPO-NAME-1)
+
+</td>
+    <td width="50%" valign="top">
+
+### 👾 Mission 02 — Project Beta  
+**Type:** Security / Python / Experiment  
+**About:** A short one-line description of what this project does.  
+**Tech:** `Python` `Automation`  
+**Link:** [Open Project](https://github.com/carlinidk/REPO-NAME-2)
+
+</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+
+### 🕹️ Mission 03 — Project Gamma  
+**Type:** Creative / Frontend / Build  
+**About:** A short one-line description of what this project does.  
+**Tech:** `React` `UI` `GitHub`  
+**Link:** [Open Project](https://github.com/carlinidk/REPO-NAME-3)
+
+</td>
+    <td width="50%" valign="top">
+
+### 🚀 Mission 04 — Project Delta  
+**Type:** Experimental / Developer Tool  
+**About:** A short one-line description of what this project does.  
+**Tech:** `JavaScript` `Node.js`  
+**Link:** [Open Project](https://github.com/carlinidk/REPO-NAME-4)
+
+</td>
+  </tr>
+</table>
+
+<p align="center">
+  <code>SELECT A MISSION • PRESS START</code>
+</p>
+
 ### 🕹️ PLAYER STATISTICS
 <p align="center">
   <picture>
