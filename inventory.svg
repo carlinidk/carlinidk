@@ -1,0 +1,287 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="896" height="340" viewBox="0 0 896 340" role="img" aria-label="Retro inventory: Python, JavaScript, HTML, CSS, Git, GitHub, VS Code">
+<rect x="2" y="2" width="892" height="336" rx="8" fill="#10101e" stroke="#6d429c" stroke-width="2"/>
+<path d="M16 42V16H42 M854 16H880V42 M16 298V324H42 M854 324H880V298" fill="none" stroke="#67e8f9" stroke-width="3"/>
+<g font-family="monospace">
+<text x="28" y="43" fill="#d8b4fe" font-size="24" font-weight="bold" letter-spacing="3">INVENTORY / 07</text>
+<text x="868" y="42" text-anchor="end" fill="#67e8f9" font-size="12">PLAYER 01</text>
+<rect x="28" y="63" width="207" height="113" rx="4" fill="#1b172b" stroke="#493460"/>
+<rect x="39" y="80" width="64" height="64" fill="#100e1c" stroke="#f4d35e"/>
+<rect x="59" y="88" width="6" height="6" fill="#f4d35e"/>
+<rect x="65" y="88" width="6" height="6" fill="#f4d35e"/>
+<rect x="71" y="88" width="6" height="6" fill="#f4d35e"/>
+<rect x="59" y="94" width="6" height="6" fill="#f4d35e"/>
+<rect x="71" y="94" width="6" height="6" fill="#f4d35e"/>
+<rect x="59" y="100" width="6" height="6" fill="#f4d35e"/>
+<rect x="65" y="100" width="6" height="6" fill="#f4d35e"/>
+<rect x="71" y="100" width="6" height="6" fill="#f4d35e"/>
+<rect x="77" y="100" width="6" height="6" fill="#f4d35e"/>
+<rect x="47" y="106" width="6" height="6" fill="#f4d35e"/>
+<rect x="53" y="106" width="6" height="6" fill="#f4d35e"/>
+<rect x="59" y="106" width="6" height="6" fill="#f4d35e"/>
+<rect x="65" y="106" width="6" height="6" fill="#f4d35e"/>
+<rect x="71" y="106" width="6" height="6" fill="#f4d35e"/>
+<rect x="77" y="106" width="6" height="6" fill="#f4d35e"/>
+<rect x="47" y="112" width="6" height="6" fill="#f4d35e"/>
+<rect x="53" y="112" width="6" height="6" fill="#f4d35e"/>
+<rect x="59" y="112" width="6" height="6" fill="#f4d35e"/>
+<rect x="65" y="112" width="6" height="6" fill="#f4d35e"/>
+<rect x="71" y="112" width="6" height="6" fill="#f4d35e"/>
+<rect x="77" y="112" width="6" height="6" fill="#f4d35e"/>
+<rect x="83" y="112" width="6" height="6" fill="#f4d35e"/>
+<rect x="89" y="112" width="6" height="6" fill="#f4d35e"/>
+<rect x="59" y="118" width="6" height="6" fill="#f4d35e"/>
+<rect x="65" y="118" width="6" height="6" fill="#f4d35e"/>
+<rect x="71" y="118" width="6" height="6" fill="#f4d35e"/>
+<rect x="77" y="118" width="6" height="6" fill="#f4d35e"/>
+<rect x="83" y="118" width="6" height="6" fill="#f4d35e"/>
+<rect x="89" y="118" width="6" height="6" fill="#f4d35e"/>
+<rect x="59" y="124" width="6" height="6" fill="#f4d35e"/>
+<rect x="65" y="124" width="6" height="6" fill="#f4d35e"/>
+<rect x="71" y="124" width="6" height="6" fill="#f4d35e"/>
+<rect x="77" y="124" width="6" height="6" fill="#f4d35e"/>
+<rect x="59" y="130" width="6" height="6" fill="#f4d35e"/>
+<rect x="71" y="130" width="6" height="6" fill="#f4d35e"/>
+<text x="113" y="100" fill="#f4d35e" font-size="15" font-weight="bold">PYTHON</text>
+<text x="113" y="118" fill="#a9a0bd" font-size="10">LANGUAGE</text>
+<text x="113" y="138" fill="#67e8f9" font-size="10">UNLOCKED</text>
+<text x="40" y="164" fill="#76658d" font-size="10">ITEM_01</text>
+<rect x="239" y="63" width="207" height="113" rx="4" fill="#1b172b" stroke="#493460"/>
+<rect x="250" y="80" width="64" height="64" fill="#100e1c" stroke="#f7df1e"/>
+<rect x="258" y="88" width="6" height="6" fill="#f7df1e"/>
+<rect x="264" y="88" width="6" height="6" fill="#f7df1e"/>
+<rect x="270" y="88" width="6" height="6" fill="#f7df1e"/>
+<rect x="276" y="88" width="6" height="6" fill="#f7df1e"/>
+<rect x="282" y="88" width="6" height="6" fill="#f7df1e"/>
+<rect x="288" y="88" width="6" height="6" fill="#f7df1e"/>
+<rect x="294" y="88" width="6" height="6" fill="#f7df1e"/>
+<rect x="300" y="88" width="6" height="6" fill="#f7df1e"/>
+<rect x="258" y="94" width="6" height="6" fill="#f7df1e"/>
+<rect x="300" y="94" width="6" height="6" fill="#f7df1e"/>
+<rect x="258" y="100" width="6" height="6" fill="#f7df1e"/>
+<rect x="276" y="100" width="6" height="6" fill="#f7df1e"/>
+<rect x="288" y="100" width="6" height="6" fill="#f7df1e"/>
+<rect x="300" y="100" width="6" height="6" fill="#f7df1e"/>
+<rect x="258" y="106" width="6" height="6" fill="#f7df1e"/>
+<rect x="276" y="106" width="6" height="6" fill="#f7df1e"/>
+<rect x="288" y="106" width="6" height="6" fill="#f7df1e"/>
+<rect x="294" y="106" width="6" height="6" fill="#f7df1e"/>
+<rect x="300" y="106" width="6" height="6" fill="#f7df1e"/>
+<rect x="258" y="112" width="6" height="6" fill="#f7df1e"/>
+<rect x="276" y="112" width="6" height="6" fill="#f7df1e"/>
+<rect x="288" y="112" width="6" height="6" fill="#f7df1e"/>
+<rect x="300" y="112" width="6" height="6" fill="#f7df1e"/>
+<rect x="258" y="118" width="6" height="6" fill="#f7df1e"/>
+<rect x="270" y="118" width="6" height="6" fill="#f7df1e"/>
+<rect x="276" y="118" width="6" height="6" fill="#f7df1e"/>
+<rect x="288" y="118" width="6" height="6" fill="#f7df1e"/>
+<rect x="300" y="118" width="6" height="6" fill="#f7df1e"/>
+<rect x="258" y="124" width="6" height="6" fill="#f7df1e"/>
+<rect x="288" y="124" width="6" height="6" fill="#f7df1e"/>
+<rect x="300" y="124" width="6" height="6" fill="#f7df1e"/>
+<rect x="258" y="130" width="6" height="6" fill="#f7df1e"/>
+<rect x="264" y="130" width="6" height="6" fill="#f7df1e"/>
+<rect x="270" y="130" width="6" height="6" fill="#f7df1e"/>
+<rect x="276" y="130" width="6" height="6" fill="#f7df1e"/>
+<rect x="282" y="130" width="6" height="6" fill="#f7df1e"/>
+<rect x="288" y="130" width="6" height="6" fill="#f7df1e"/>
+<rect x="294" y="130" width="6" height="6" fill="#f7df1e"/>
+<rect x="300" y="130" width="6" height="6" fill="#f7df1e"/>
+<text x="324" y="100" fill="#f7df1e" font-size="15" font-weight="bold">JAVASCRIPT</text>
+<text x="324" y="118" fill="#a9a0bd" font-size="10">LANGUAGE</text>
+<text x="324" y="138" fill="#67e8f9" font-size="10">UNLOCKED</text>
+<text x="251" y="164" fill="#76658d" font-size="10">ITEM_02</text>
+<rect x="450" y="63" width="207" height="113" rx="4" fill="#1b172b" stroke="#493460"/>
+<rect x="461" y="80" width="64" height="64" fill="#100e1c" stroke="#ff875e"/>
+<rect x="469" y="88" width="6" height="6" fill="#ff875e"/>
+<rect x="475" y="88" width="6" height="6" fill="#ff875e"/>
+<rect x="481" y="88" width="6" height="6" fill="#ff875e"/>
+<rect x="487" y="88" width="6" height="6" fill="#ff875e"/>
+<rect x="493" y="88" width="6" height="6" fill="#ff875e"/>
+<rect x="499" y="88" width="6" height="6" fill="#ff875e"/>
+<rect x="505" y="88" width="6" height="6" fill="#ff875e"/>
+<rect x="511" y="88" width="6" height="6" fill="#ff875e"/>
+<rect x="469" y="94" width="6" height="6" fill="#ff875e"/>
+<rect x="475" y="94" width="6" height="6" fill="#ff875e"/>
+<rect x="505" y="94" width="6" height="6" fill="#ff875e"/>
+<rect x="511" y="94" width="6" height="6" fill="#ff875e"/>
+<rect x="475" y="100" width="6" height="6" fill="#ff875e"/>
+<rect x="487" y="100" width="6" height="6" fill="#ff875e"/>
+<rect x="493" y="100" width="6" height="6" fill="#ff875e"/>
+<rect x="499" y="100" width="6" height="6" fill="#ff875e"/>
+<rect x="505" y="100" width="6" height="6" fill="#ff875e"/>
+<rect x="475" y="106" width="6" height="6" fill="#ff875e"/>
+<rect x="487" y="106" width="6" height="6" fill="#ff875e"/>
+<rect x="505" y="106" width="6" height="6" fill="#ff875e"/>
+<rect x="475" y="112" width="6" height="6" fill="#ff875e"/>
+<rect x="481" y="112" width="6" height="6" fill="#ff875e"/>
+<rect x="487" y="112" width="6" height="6" fill="#ff875e"/>
+<rect x="493" y="112" width="6" height="6" fill="#ff875e"/>
+<rect x="505" y="112" width="6" height="6" fill="#ff875e"/>
+<rect x="481" y="118" width="6" height="6" fill="#ff875e"/>
+<rect x="493" y="118" width="6" height="6" fill="#ff875e"/>
+<rect x="481" y="124" width="6" height="6" fill="#ff875e"/>
+<rect x="487" y="124" width="6" height="6" fill="#ff875e"/>
+<rect x="493" y="124" width="6" height="6" fill="#ff875e"/>
+<rect x="487" y="130" width="6" height="6" fill="#ff875e"/>
+<text x="535" y="100" fill="#ff875e" font-size="15" font-weight="bold">HTML</text>
+<text x="535" y="118" fill="#a9a0bd" font-size="10">MARKUP</text>
+<text x="535" y="138" fill="#67e8f9" font-size="10">UNLOCKED</text>
+<text x="462" y="164" fill="#76658d" font-size="10">ITEM_03</text>
+<rect x="661" y="63" width="207" height="113" rx="4" fill="#1b172b" stroke="#493460"/>
+<rect x="672" y="80" width="64" height="64" fill="#100e1c" stroke="#67e8f9"/>
+<rect x="680" y="88" width="6" height="6" fill="#67e8f9"/>
+<rect x="686" y="88" width="6" height="6" fill="#67e8f9"/>
+<rect x="692" y="88" width="6" height="6" fill="#67e8f9"/>
+<rect x="698" y="88" width="6" height="6" fill="#67e8f9"/>
+<rect x="704" y="88" width="6" height="6" fill="#67e8f9"/>
+<rect x="710" y="88" width="6" height="6" fill="#67e8f9"/>
+<rect x="716" y="88" width="6" height="6" fill="#67e8f9"/>
+<rect x="722" y="88" width="6" height="6" fill="#67e8f9"/>
+<rect x="680" y="94" width="6" height="6" fill="#67e8f9"/>
+<rect x="686" y="94" width="6" height="6" fill="#67e8f9"/>
+<rect x="716" y="94" width="6" height="6" fill="#67e8f9"/>
+<rect x="722" y="94" width="6" height="6" fill="#67e8f9"/>
+<rect x="686" y="100" width="6" height="6" fill="#67e8f9"/>
+<rect x="692" y="100" width="6" height="6" fill="#67e8f9"/>
+<rect x="698" y="100" width="6" height="6" fill="#67e8f9"/>
+<rect x="704" y="100" width="6" height="6" fill="#67e8f9"/>
+<rect x="710" y="100" width="6" height="6" fill="#67e8f9"/>
+<rect x="716" y="100" width="6" height="6" fill="#67e8f9"/>
+<rect x="686" y="106" width="6" height="6" fill="#67e8f9"/>
+<rect x="710" y="106" width="6" height="6" fill="#67e8f9"/>
+<rect x="716" y="106" width="6" height="6" fill="#67e8f9"/>
+<rect x="686" y="112" width="6" height="6" fill="#67e8f9"/>
+<rect x="692" y="112" width="6" height="6" fill="#67e8f9"/>
+<rect x="698" y="112" width="6" height="6" fill="#67e8f9"/>
+<rect x="704" y="112" width="6" height="6" fill="#67e8f9"/>
+<rect x="710" y="112" width="6" height="6" fill="#67e8f9"/>
+<rect x="716" y="112" width="6" height="6" fill="#67e8f9"/>
+<rect x="692" y="118" width="6" height="6" fill="#67e8f9"/>
+<rect x="704" y="118" width="6" height="6" fill="#67e8f9"/>
+<rect x="692" y="124" width="6" height="6" fill="#67e8f9"/>
+<rect x="698" y="124" width="6" height="6" fill="#67e8f9"/>
+<rect x="704" y="124" width="6" height="6" fill="#67e8f9"/>
+<rect x="698" y="130" width="6" height="6" fill="#67e8f9"/>
+<text x="746" y="100" fill="#67e8f9" font-size="15" font-weight="bold">CSS</text>
+<text x="746" y="118" fill="#a9a0bd" font-size="10">STYLING</text>
+<text x="746" y="138" fill="#67e8f9" font-size="10">UNLOCKED</text>
+<text x="673" y="164" fill="#76658d" font-size="10">ITEM_04</text>
+<rect x="28" y="186" width="207" height="113" rx="4" fill="#1b172b" stroke="#493460"/>
+<rect x="39" y="203" width="64" height="64" fill="#100e1c" stroke="#ff8b83"/>
+<rect x="65" y="211" width="6" height="6" fill="#ff8b83"/>
+<rect x="71" y="211" width="6" height="6" fill="#ff8b83"/>
+<rect x="59" y="217" width="6" height="6" fill="#ff8b83"/>
+<rect x="65" y="217" width="6" height="6" fill="#ff8b83"/>
+<rect x="77" y="217" width="6" height="6" fill="#ff8b83"/>
+<rect x="53" y="223" width="6" height="6" fill="#ff8b83"/>
+<rect x="59" y="223" width="6" height="6" fill="#ff8b83"/>
+<rect x="71" y="223" width="6" height="6" fill="#ff8b83"/>
+<rect x="83" y="223" width="6" height="6" fill="#ff8b83"/>
+<rect x="47" y="229" width="6" height="6" fill="#ff8b83"/>
+<rect x="53" y="229" width="6" height="6" fill="#ff8b83"/>
+<rect x="71" y="229" width="6" height="6" fill="#ff8b83"/>
+<rect x="83" y="229" width="6" height="6" fill="#ff8b83"/>
+<rect x="89" y="229" width="6" height="6" fill="#ff8b83"/>
+<rect x="53" y="235" width="6" height="6" fill="#ff8b83"/>
+<rect x="59" y="235" width="6" height="6" fill="#ff8b83"/>
+<rect x="71" y="235" width="6" height="6" fill="#ff8b83"/>
+<rect x="83" y="235" width="6" height="6" fill="#ff8b83"/>
+<rect x="59" y="241" width="6" height="6" fill="#ff8b83"/>
+<rect x="65" y="241" width="6" height="6" fill="#ff8b83"/>
+<rect x="77" y="241" width="6" height="6" fill="#ff8b83"/>
+<rect x="65" y="247" width="6" height="6" fill="#ff8b83"/>
+<rect x="71" y="247" width="6" height="6" fill="#ff8b83"/>
+<text x="113" y="223" fill="#ff8b83" font-size="15" font-weight="bold">GIT</text>
+<text x="113" y="241" fill="#a9a0bd" font-size="10">VERSION CONTROL</text>
+<text x="113" y="261" fill="#67e8f9" font-size="10">UNLOCKED</text>
+<text x="40" y="287" fill="#76658d" font-size="10">ITEM_05</text>
+<rect x="239" y="186" width="207" height="113" rx="4" fill="#1b172b" stroke="#493460"/>
+<rect x="250" y="203" width="64" height="64" fill="#100e1c" stroke="#e9d5ff"/>
+<rect x="264" y="211" width="6" height="6" fill="#e9d5ff"/>
+<rect x="270" y="211" width="6" height="6" fill="#e9d5ff"/>
+<rect x="288" y="211" width="6" height="6" fill="#e9d5ff"/>
+<rect x="294" y="211" width="6" height="6" fill="#e9d5ff"/>
+<rect x="258" y="217" width="6" height="6" fill="#e9d5ff"/>
+<rect x="264" y="217" width="6" height="6" fill="#e9d5ff"/>
+<rect x="270" y="217" width="6" height="6" fill="#e9d5ff"/>
+<rect x="276" y="217" width="6" height="6" fill="#e9d5ff"/>
+<rect x="282" y="217" width="6" height="6" fill="#e9d5ff"/>
+<rect x="288" y="217" width="6" height="6" fill="#e9d5ff"/>
+<rect x="294" y="217" width="6" height="6" fill="#e9d5ff"/>
+<rect x="300" y="217" width="6" height="6" fill="#e9d5ff"/>
+<rect x="258" y="223" width="6" height="6" fill="#e9d5ff"/>
+<rect x="264" y="223" width="6" height="6" fill="#e9d5ff"/>
+<rect x="270" y="223" width="6" height="6" fill="#e9d5ff"/>
+<rect x="276" y="223" width="6" height="6" fill="#e9d5ff"/>
+<rect x="282" y="223" width="6" height="6" fill="#e9d5ff"/>
+<rect x="288" y="223" width="6" height="6" fill="#e9d5ff"/>
+<rect x="294" y="223" width="6" height="6" fill="#e9d5ff"/>
+<rect x="300" y="223" width="6" height="6" fill="#e9d5ff"/>
+<rect x="258" y="229" width="6" height="6" fill="#e9d5ff"/>
+<rect x="264" y="229" width="6" height="6" fill="#e9d5ff"/>
+<rect x="276" y="229" width="6" height="6" fill="#e9d5ff"/>
+<rect x="282" y="229" width="6" height="6" fill="#e9d5ff"/>
+<rect x="294" y="229" width="6" height="6" fill="#e9d5ff"/>
+<rect x="300" y="229" width="6" height="6" fill="#e9d5ff"/>
+<rect x="258" y="235" width="6" height="6" fill="#e9d5ff"/>
+<rect x="264" y="235" width="6" height="6" fill="#e9d5ff"/>
+<rect x="270" y="235" width="6" height="6" fill="#e9d5ff"/>
+<rect x="276" y="235" width="6" height="6" fill="#e9d5ff"/>
+<rect x="282" y="235" width="6" height="6" fill="#e9d5ff"/>
+<rect x="288" y="235" width="6" height="6" fill="#e9d5ff"/>
+<rect x="294" y="235" width="6" height="6" fill="#e9d5ff"/>
+<rect x="300" y="235" width="6" height="6" fill="#e9d5ff"/>
+<rect x="264" y="241" width="6" height="6" fill="#e9d5ff"/>
+<rect x="270" y="241" width="6" height="6" fill="#e9d5ff"/>
+<rect x="276" y="241" width="6" height="6" fill="#e9d5ff"/>
+<rect x="282" y="241" width="6" height="6" fill="#e9d5ff"/>
+<rect x="288" y="241" width="6" height="6" fill="#e9d5ff"/>
+<rect x="294" y="241" width="6" height="6" fill="#e9d5ff"/>
+<rect x="270" y="247" width="6" height="6" fill="#e9d5ff"/>
+<rect x="276" y="247" width="6" height="6" fill="#e9d5ff"/>
+<rect x="282" y="247" width="6" height="6" fill="#e9d5ff"/>
+<rect x="288" y="247" width="6" height="6" fill="#e9d5ff"/>
+<rect x="264" y="253" width="6" height="6" fill="#e9d5ff"/>
+<rect x="270" y="253" width="6" height="6" fill="#e9d5ff"/>
+<rect x="288" y="253" width="6" height="6" fill="#e9d5ff"/>
+<rect x="294" y="253" width="6" height="6" fill="#e9d5ff"/>
+<text x="324" y="223" fill="#e9d5ff" font-size="15" font-weight="bold">GITHUB</text>
+<text x="324" y="241" fill="#a9a0bd" font-size="10">PLATFORM</text>
+<text x="324" y="261" fill="#67e8f9" font-size="10">UNLOCKED</text>
+<text x="251" y="287" fill="#76658d" font-size="10">ITEM_06</text>
+<rect x="450" y="186" width="207" height="113" rx="4" fill="#1b172b" stroke="#493460"/>
+<rect x="461" y="203" width="64" height="64" fill="#100e1c" stroke="#60a5fa"/>
+<rect x="499" y="211" width="6" height="6" fill="#60a5fa"/>
+<rect x="505" y="211" width="6" height="6" fill="#60a5fa"/>
+<rect x="475" y="217" width="6" height="6" fill="#60a5fa"/>
+<rect x="493" y="217" width="6" height="6" fill="#60a5fa"/>
+<rect x="499" y="217" width="6" height="6" fill="#60a5fa"/>
+<rect x="505" y="217" width="6" height="6" fill="#60a5fa"/>
+<rect x="475" y="223" width="6" height="6" fill="#60a5fa"/>
+<rect x="481" y="223" width="6" height="6" fill="#60a5fa"/>
+<rect x="487" y="223" width="6" height="6" fill="#60a5fa"/>
+<rect x="493" y="223" width="6" height="6" fill="#60a5fa"/>
+<rect x="505" y="223" width="6" height="6" fill="#60a5fa"/>
+<rect x="481" y="229" width="6" height="6" fill="#60a5fa"/>
+<rect x="487" y="229" width="6" height="6" fill="#60a5fa"/>
+<rect x="505" y="229" width="6" height="6" fill="#60a5fa"/>
+<rect x="475" y="235" width="6" height="6" fill="#60a5fa"/>
+<rect x="481" y="235" width="6" height="6" fill="#60a5fa"/>
+<rect x="487" y="235" width="6" height="6" fill="#60a5fa"/>
+<rect x="493" y="235" width="6" height="6" fill="#60a5fa"/>
+<rect x="505" y="235" width="6" height="6" fill="#60a5fa"/>
+<rect x="475" y="241" width="6" height="6" fill="#60a5fa"/>
+<rect x="493" y="241" width="6" height="6" fill="#60a5fa"/>
+<rect x="499" y="241" width="6" height="6" fill="#60a5fa"/>
+<rect x="505" y="241" width="6" height="6" fill="#60a5fa"/>
+<rect x="499" y="247" width="6" height="6" fill="#60a5fa"/>
+<rect x="505" y="247" width="6" height="6" fill="#60a5fa"/>
+<text x="535" y="223" fill="#60a5fa" font-size="15" font-weight="bold">VS CODE</text>
+<text x="535" y="241" fill="#a9a0bd" font-size="10">EDITOR</text>
+<text x="535" y="261" fill="#67e8f9" font-size="10">UNLOCKED</text>
+<text x="462" y="287" fill="#76658d" font-size="10">ITEM_07</text>
+<rect x="661" y="186" width="207" height="113" rx="4" fill="#14121f" stroke="#493460" stroke-dasharray="5 5"/>
+<text x="764" y="236" text-anchor="middle" fill="#76658d" font-size="28">?</text>
+<text x="764" y="261" text-anchor="middle" fill="#a9a0bd" font-size="12">NEXT UNLOCK...</text>
+<text x="448" y="323" text-anchor="middle" font-size="10" fill="#a9a0bd" letter-spacing="2">COLLECT SKILLS. BUILD WORLDS.</text>
+</g></svg>
