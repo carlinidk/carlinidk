@@ -107,17 +107,6 @@ interests:
 <p align="center">
   <code>INSERT COIN • EAT COMMITS • LEVEL UP</code>
 </p>
-
-### 👾 EXPLORE MY WORLD
-
-<p align="center">
-  <a href="https://littlerock.in">🌐 WEBSITE</a>
-  •
-  <a href="https://github.com/carlinidk?tab=repositories">💾 PROJECTS</a>
-</p>
-
----
-
 ---
 
 ### 📡 LEVEL 04 — NETWORK CONNECTION
