@@ -1,4 +1,6 @@
-
+<p align="center">
+  <img src="./arcade.gif" width="100%" alt="Carlinidk Arcade"/>
+</p>
 <h1 align="center">👾 CARLINIDK.EXE</h1>
 
 <p align="center">
