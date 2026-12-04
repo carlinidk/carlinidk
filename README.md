@@ -84,7 +84,18 @@ interests:
   <code>SELECT A MISSION • PRESS START</code>
 </p>
 
-### 🕹️ PLAYER STATISTICS
+---
+
+### 📊 PLAYER STATISTICS
+
+<p align="center">
+  <img src="./player-stats.svg" width="100%" alt="Live Player Statistics"/>
+</p>
+
+<p align="center">
+  <code>XP SYNC ENABLED • DAILY UPDATES</code>
+</p>
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/carlinidk/carlinidk/output/pacman-contribution-graph-dark.svg">
