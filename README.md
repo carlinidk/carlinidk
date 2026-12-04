@@ -30,10 +30,16 @@ interests:
 </p>
 
 ### 🕹️ PLAYER STATISTICS
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/carlinidk/carlinidk/output/pacman-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/carlinidk/carlinidk/output/pacman-contribution-graph.svg">
+    <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/carlinidk/carlinidk/output/pacman-contribution-graph-dark.svg">
+  </picture>
+</p>
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=carlinidk&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C084FC&text_color=E2E8F0&icon_color=67E8F9"/>
-  <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=carlinidk&layout=compact&hide_border=true&bg_color=0D1117&title_color=C084FC&text_color=E2E8F0"/>
+  <code>INSERT COIN • EAT COMMITS • LEVEL UP</code>
 </p>
 
 ### 👾 EXPLORE MY WORLD
