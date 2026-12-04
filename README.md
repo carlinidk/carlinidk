@@ -107,7 +107,27 @@ interests:
 
 ---
 
+---
+
+### 📡 LEVEL 04 — NETWORK CONNECTION
+
 <p align="center">
-  <b>GAME SAVED.</b><br/>
-  <code>More levels loading...</code>
+  <a href="https://littlerock.in">
+    <img src="https://img.shields.io/badge/WEBSITE-241735?style=for-the-badge&logo=googlechrome&logoColor=C084FC" alt="Website"/>
+  </a>
+  <a href="https://github.com/carlinidk">
+    <img src="https://img.shields.io/badge/GITHUB-241735?style=for-the-badge&logo=github&logoColor=67E8F9" alt="GitHub"/>
+  </a>
+  <a href="https://github.com/carlinidk?tab=repositories">
+    <img src="https://img.shields.io/badge/PROJECTS-241735?style=for-the-badge&logo=git&logoColor=C084FC" alt="Projects"/>
+  </a>
 </p>
+
+<p align="center">
+  <img src="./arcade-footer.svg" width="100%" alt="Game saved. Continue?"/>
+</p>
+
+<p align="center">
+  <sub>© CARLINIDK.EXE — BUILT WITH CODE & CURIOSITY.</sub>
+</p>
+
