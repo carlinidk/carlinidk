@@ -26,9 +26,12 @@ interests:
 ### ⚔️ INVENTORY
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,html,css,git,github,vscode&theme=dark"/>
+  <img src="./inventory.svg" width="100%" alt="Player inventory"/>
 </p>
 
+<p align="center">
+  <code>NEW SKILLS LOADING...</code>
+</p>
 ### 🕹️ PLAYER STATISTICS
 <p align="center">
   <picture>
