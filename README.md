@@ -9,8 +9,6 @@
 
 ---
 
-### 🎮 PLAYER PROFILE
-
 ```yaml
 username: carlinidk
 class: Creative Developer
@@ -23,7 +21,6 @@ interests:
   - Digital Experiments
 ```
 
-### ⚔️ INVENTORY
 
 <p align="center">
   <img src="./inventory.svg" width="100%" alt="Player inventory"/>
@@ -35,7 +32,6 @@ interests:
 
 ---
 
-## 🏆 LEVEL 03 — FEATURED BUILDS
 
 <table>
   <tr>
@@ -86,7 +82,6 @@ interests:
 
 ---
 
-### 📊 PLAYER STATISTICS
 
 <p align="center">
   <img src="./player-stats.svg" width="100%" alt="Live Player Statistics"/>
@@ -109,7 +104,6 @@ interests:
 </p>
 ---
 
-### 📡 LEVEL 04 — NETWORK CONNECTION
 
 <p align="center">
   <a href="https://littlerock.in">
